@@ -1,0 +1,722 @@
+{
+    "rbi": {
+        "Press Releases": [
+            {
+                "id": "rbi_2856298314",
+                "title": "RBI Issues Amendment Directions on ‘Suspected Money Mule Accounts to Prevent Cyber-enabled Financial Frauds’",
+                "description": "",
+                "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64062",
+                "published_at": "2026-11-30T04:48:32.182730+05:30"
+            },
+            {
+                "id": "rbi_2984293882",
+                "title": "RBI to conduct Overnight Variable Rate Repo (VRR) auction under LAF on November 30, 2026",
+                "description": "",
+                "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64061",
+                "published_at": "2026-11-30T04:48:32.182730+05:30"
+            },
+            {
+                "id": "rbi_2665796718",
+                "title": "Auction of State Government Securities",
+                "description": "",
+                "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64060",
+                "published_at": "2026-11-30T04:48:32.182730+05:30"
+            },
+            {
+                "id": "rbi_2791064669",
+                "title": "Thirty First Meeting of the Standing Advisory Committee (SAC) to Review the Flow of Credit to the MSME Sector in Kolkata on November 27, 2026",
+                "description": "",
+                "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64059",
+                "published_at": "2026-11-30T04:48:32.182730+05:30"
+            },
+            {
+                "id": "rbi_204966931",
+                "title": "Auction of 91-Day, 182-Day and 364-Day Treasury Bills",
+                "description": "",
+                "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64058",
+                "published_at": "2026-11-30T04:48:32.182730+05:30"
+            },
+            {
+                "id": "rbi_3420061429",
+                "title": "Reserve Bank of India – Bulletin Weekly Statistical Supplement – Extract",
+                "description": "",
+                "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64057",
+                "published_at": "2026-11-30T04:48:32.182730+05:30"
+            },
+            {
+                "id": "rbi_486777239",
+                "title": "Government Stock - Full Auction Results",
+                "description": "",
+                "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64056",
+                "published_at": "2026-11-30T04:48:32.182730+05:30"
+            },
+            {
+                "id": "rbi_441500395",
+                "title": "Government Stock - Auction Results: Cut-off",
+                "description": "",
+                "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64055",
+                "published_at": "2026-11-30T04:48:32.182730+05:30"
+            },
+            {
+                "id": "rbi_1170684063",
+                "title": "Result of the 3-day Variable Rate Repo (VRR) auction held on November 27, 2026",
+                "description": "",
+                "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64054",
+                "published_at": "2026-11-30T04:48:32.182730+05:30"
+            },
+            {
+                "id": "rbi_3674320741",
+                "title": "Result of Underwriting Auction conducted on November 27, 2026",
+                "description": "",
+                "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64053",
+                "published_at": "2026-11-30T04:48:32.182730+05:30"
+            }
+        ],
+        "Speeches": [
+            {
+                "id": "rbi_1828514338",
+                "title": "MSMEs as Catalysts for Building a Resilient and Inclusive Economy – Address by Shri Sanjay Malhotra, Governor at the SME Finance & Investment Summit on November 27, 2026 -",
+                "description": "",
+                "url": "https://www.rbi.org.in/scripts/BS_SpeechesView.aspx?id=1593",
+                "published_at": "2026-11-30T04:48:32.182730+05:30"
+            },
+            {
+                "id": "rbi_1749222686",
+                "title": "Government Securities Market: Deepening Liquidity, Broadening Participation and Strengthening Resilience – the Expanding Role of Primary Dealers - Address by Shri Rohit Jain, Deputy Governor at the Primary Dealers’ Association of India (PDAI) Seminar 2026 on November 23, 2026 in Mumbai -",
+                "description": "",
+                "url": "https://www.rbi.org.in/scripts/BS_SpeechesView.aspx?id=1592",
+                "published_at": "2026-11-30T04:48:32.182730+05:30"
+            },
+            {
+                "id": "rbi_388102189",
+                "title": "Rebasing the Key Macro Series: From Better Measurement to Better Policy<sup>1</sup> - Inaugural Address by Dr. Poonam Gupta, Deputy Governor, at the ‘Data Users Conference on the new series of GDP, CPI and IIP’, Organised by the Ministry of Statistics and Programme Implementation (MoSPI) in Mumbai on November 23, 2026 -",
+                "description": "",
+                "url": "https://www.rbi.org.in/scripts/BS_SpeechesView.aspx?id=1591",
+                "published_at": "2026-11-30T04:48:32.182730+05:30"
+            },
+            {
+                "id": "rbi_937598800",
+                "title": "The Customer at the Centre: Building a Responsible, Resilient and Sustainable Microfinance Sector - Keynote address<sup>[1]</sup> delivered by Shri Shirish Chandra Murmu, Deputy Governor, at MFIN event in Mumbai, on November 13, 2026 -",
+                "description": "",
+                "url": "https://www.rbi.org.in/scripts/BS_SpeechesView.aspx?id=1590",
+                "published_at": "2026-11-30T04:48:32.182730+05:30"
+            },
+            {
+                "id": "rbi_3095390156",
+                "title": "RBI Podcast: From Paisa to Policy | Understanding Central Bank Digital Currency -",
+                "description": "",
+                "url": "https://www.rbi.org.in/scripts/BS_SpeechesView.aspx?id=1588",
+                "published_at": "2026-11-30T04:48:32.182730+05:30"
+            },
+            {
+                "id": "rbi_1979710723",
+                "title": "Leading Today, Building for Tomorrow - Special address by Shri Swaminathan J, Deputy Governor at the Leadership Conference of Indian Bank in Chennai on October 23, 2026 -",
+                "description": "",
+                "url": "https://www.rbi.org.in/scripts/BS_SpeechesView.aspx?id=1587",
+                "published_at": "2026-11-30T04:48:32.182730+05:30"
+            },
+            {
+                "id": "rbi_2185529284",
+                "title": "Economic Resilience, Thinner Buffers, Emerging Risks Globally: Where Does India Stand?<sup>[1]</sup> - Address by Dr. Poonam Gupta, Deputy Governor, Reserve Bank of India, at the Business Standard BFSI Insight Summit -",
+                "description": "",
+                "url": "https://www.rbi.org.in/scripts/BS_SpeechesView.aspx?id=1586",
+                "published_at": "2026-11-30T04:48:32.182730+05:30"
+            },
+            {
+                "id": "rbi_3413311430",
+                "title": "गवर्नर का स्वागत संबोधन - RBI के डेटा सेंटर और साइबर सुरक्षा प्रशिक्षण संस्थान का  उद्घाटन -",
+                "description": "",
+                "url": "https://www.rbi.org.in/scripts/BS_SpeechesView.aspx?id=1585",
+                "published_at": "2026-11-30T04:48:32.182730+05:30"
+            },
+            {
+                "id": "rbi_2179565573",
+                "title": "Growth with Responsibility: The Next Balance Sheet - Special Address by Shri Swaminathan J, Deputy Governor, Reserve Bank of India at the FE Modern BFSI Summit 2026 in Mumbai on October 15, 2026 -",
+                "description": "",
+                "url": "https://www.rbi.org.in/scripts/BS_SpeechesView.aspx?id=1584",
+                "published_at": "2026-11-30T04:48:32.182730+05:30"
+            },
+            {
+                "id": "rbi_784368492",
+                "title": "Edited Transcript of the Reserve Bank of India’s Post-Monetary Policy Press Conference: October 7, 2026 (Wednesday) -",
+                "description": "",
+                "url": "https://www.rbi.org.in/scripts/BS_SpeechesView.aspx?id=1583",
+                "published_at": "2026-11-30T04:48:32.182730+05:30"
+            }
+        ],
+        "Notifications": [
+            {
+                "id": "rbi_3985001006",
+                "title": "Reserve Bank of India (Payment Banks - Know Your Customer) Amendment Directions, 2026",
+                "description": "",
+                "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13768&Mode=0",
+                "published_at": "2026-11-30T04:48:32.182730+05:30"
+            },
+            {
+                "id": "rbi_2525071997",
+                "title": "Reserve Bank of India (Urban Co-operative Banks - Know Your Customer) Second Amendment Directions, 2026",
+                "description": "",
+                "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13767&Mode=0",
+                "published_at": "2026-11-30T04:48:32.182730+05:30"
+            },
+            {
+                "id": "rbi_2589671849",
+                "title": "Reserve Bank of India (Regional Rural Banks - Know Your Customer) Second Amendment Directions, 2026",
+                "description": "",
+                "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13766&Mode=0",
+                "published_at": "2026-11-30T04:48:32.182730+05:30"
+            },
+            {
+                "id": "rbi_815082272",
+                "title": "Reserve Bank of India (Local Area Banks - Know Your Customer) Second Amendment Directions, 2026",
+                "description": "",
+                "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13765&Mode=0",
+                "published_at": "2026-11-30T04:48:32.182730+05:30"
+            },
+            {
+                "id": "rbi_3952181793",
+                "title": "Reserve Bank of India (Small Finance Banks - Know Your Customer) Second Amendment Directions, 2026",
+                "description": "",
+                "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13764&Mode=0",
+                "published_at": "2026-11-30T04:48:32.182730+05:30"
+            },
+            {
+                "id": "rbi_2392697412",
+                "title": "Reserve Bank of India (Commercial Banks - Know Your Customer) Second Amendment Directions, 2026",
+                "description": "",
+                "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13763&Mode=0",
+                "published_at": "2026-11-30T04:48:32.182730+05:30"
+            },
+            {
+                "id": "rbi_2557994109",
+                "title": "Reserve Bank of India (White Label ATM Operators) Directions, 2026",
+                "description": "",
+                "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13762&Mode=0",
+                "published_at": "2026-11-30T04:48:32.182730+05:30"
+            },
+            {
+                "id": "rbi_1818040145",
+                "title": "Reserve Bank of India (Cash Withdrawal Transactions through Automated Teller Machines and Point of Sale Terminals) Directions, 2026",
+                "description": "",
+                "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13761&Mode=0",
+                "published_at": "2026-11-30T04:48:32.182730+05:30"
+            },
+            {
+                "id": "rbi_1780088005",
+                "title": "Reserve Bank of India (Digital Payments – Card-based transaction) Directions, 2026",
+                "description": "",
+                "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13760&Mode=0",
+                "published_at": "2026-11-30T04:48:32.182730+05:30"
+            },
+            {
+                "id": "rbi_913500356",
+                "title": "Section 42(1) of the Reserve Bank of India Act, 1934 - Change in Daily Minimum Cash Reserve Maintenance Requirement",
+                "description": "",
+                "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13759&Mode=0",
+                "published_at": "2026-11-30T04:48:32.182730+05:30"
+            }
+        ],
+        "Tenders": [
+            {
+                "id": "rbi_2779647130",
+                "title": "Minutes of Pre-Bid Meeting - Empaneled CPSUs for Selection of Project Management Consultant (PMC) for Construction of Residential Staff Quarters for Reserve Bank of India at Chembur, Mumbai",
+                "description": "",
+                "url": "https://www.rbi.org.in/scripts/BS_ViewTenders.aspx?id=26274",
+                "published_at": "2026-11-30T04:48:32.182730+05:30"
+            },
+            {
+                "id": "rbi_3808423196",
+                "title": "Minutes of Pre-bid Meeting - Supply and Installation of 31 B1-Mac (Basic Mac OS Based) Laptops at Reserve Bank of India, Bhopal",
+                "description": "",
+                "url": "https://www.rbi.org.in/scripts/BS_ViewTenders.aspx?id=26273",
+                "published_at": "2026-11-30T04:48:32.182730+05:30"
+            },
+            {
+                "id": "rbi_3400673983",
+                "title": "Minutes of Pre-bid Meeting - Supply and Installation of 25 Nos. Basic All-in-One (AIO) Desktops at Reserve Bank of India, Bhopal",
+                "description": "",
+                "url": "https://www.rbi.org.in/scripts/BS_ViewTenders.aspx?id=26272",
+                "published_at": "2026-11-30T04:48:32.182730+05:30"
+            },
+            {
+                "id": "rbi_2437145283",
+                "title": "Sale of NISHIGANDHA COLONY located in Aundh, Taluka-Pune City, Dist- Pune",
+                "description": "",
+                "url": "https://www.rbi.org.in/scripts/BS_ViewTenders.aspx?id=26271",
+                "published_at": "2026-11-30T04:48:32.182730+05:30"
+            },
+            {
+                "id": "rbi_2060730611",
+                "title": "Design, Supply, Installation, Testing & Commissioning (DSITC) of Stairlifts at Main Office Building, Kolkata",
+                "description": "",
+                "url": "https://www.rbi.org.in/scripts/BS_ViewTenders.aspx?id=26270",
+                "published_at": "2026-11-30T04:48:32.182730+05:30"
+            },
+            {
+                "id": "rbi_806866936",
+                "title": "Minutes of Pre-Bid Meeting - Design, Supply, Installation, Testing and Commissioning (DSITC) of X-ray Baggage Inspection System for Bank’s Main Office Building, RBI, Chennai",
+                "description": "",
+                "url": "https://www.rbi.org.in/scripts/BS_ViewTenders.aspx?id=26269",
+                "published_at": "2026-11-30T04:48:32.182730+05:30"
+            },
+            {
+                "id": "rbi_677248457",
+                "title": "Minutes of Pre-Bid Meeting - DSITC of IPCCTV Camera System at Reserve Bank of India Staff Quarters at Besant Nagar, Chennai",
+                "description": "",
+                "url": "https://www.rbi.org.in/scripts/BS_ViewTenders.aspx?id=26268",
+                "published_at": "2026-11-30T04:48:32.182730+05:30"
+            },
+            {
+                "id": "rbi_3496087597",
+                "title": "Minutes of Pre-Bid Meeting - DSITC of IPCCTV Camera System at Reserve Bank of India Staff Quarters at KK Nagar, Chennai",
+                "description": "",
+                "url": "https://www.rbi.org.in/scripts/BS_ViewTenders.aspx?id=26267",
+                "published_at": "2026-11-30T04:48:32.182730+05:30"
+            },
+            {
+                "id": "rbi_2772747469",
+                "title": "Renovation of Toilet Blocks at Ground Floor (CVPS and Vault area), Main Office Building, RBI, Lucknow",
+                "description": "",
+                "url": "https://www.rbi.org.in/scripts/BS_ViewTenders.aspx?id=26266",
+                "published_at": "2026-11-30T04:48:32.182730+05:30"
+            },
+            {
+                "id": "rbi_3328430392",
+                "title": "SITC of Guard Patrolling (Guard Tour) System at RBI New Delhi",
+                "description": "",
+                "url": "https://www.rbi.org.in/scripts/BS_ViewTenders.aspx?id=26265",
+                "published_at": "2026-11-30T04:48:32.182730+05:30"
+            }
+        ],
+        "Publications": [
+            {
+                "id": "rbi_2628125365",
+                "title": "Certificates of Authorisation issued by the Reserve Bank of India under the Payment and Settlement Systems Act, 2007 for Setting up and Operating Payment System in India",
+                "description": "",
+                "url": "https://www.rbi.org.in/scripts/AnnualReportPublications.aspx?Id=12043",
+                "published_at": "2026-11-30T04:48:32.182730+05:30"
+            },
+            {
+                "id": "rbi_667945729",
+                "title": "Half Yearly Report on Management of Foreign Exchange Reserves: April - September 2026",
+                "description": "",
+                "url": "https://www.rbi.org.in/scripts/AnnualReportPublications.aspx?Id=24125",
+                "published_at": "2026-11-30T04:48:32.182730+05:30"
+            },
+            {
+                "id": "rbi_567413139",
+                "title": "States: West   Bengal, All-India",
+                "description": "",
+                "url": "https://www.rbi.org.in/scripts/AnnualReportPublications.aspx?Id=24124",
+                "published_at": "2026-11-30T04:48:32.182730+05:30"
+            },
+            {
+                "id": "rbi_3852980954",
+                "title": "States: Telangana,   Tripura, Uttar Pradesh, Uttarakhand",
+                "description": "",
+                "url": "https://www.rbi.org.in/scripts/AnnualReportPublications.aspx?Id=24123",
+                "published_at": "2026-11-30T04:48:32.182730+05:30"
+            },
+            {
+                "id": "rbi_177171113",
+                "title": "States: Punjab, Rajasthan, Sikkim,   Tamil Nadu",
+                "description": "",
+                "url": "https://www.rbi.org.in/scripts/AnnualReportPublications.aspx?Id=24122",
+                "published_at": "2026-11-30T04:48:32.182730+05:30"
+            },
+            {
+                "id": "rbi_1788491581",
+                "title": "States: Madhya Pradesh,  Maharashtra, Mizoram, Odisha",
+                "description": "",
+                "url": "https://www.rbi.org.in/scripts/AnnualReportPublications.aspx?Id=24121",
+                "published_at": "2026-11-30T04:48:32.182730+05:30"
+            },
+            {
+                "id": "rbi_4069363774",
+                "title": "States: Himachal Pradesh,  Jharkhand, Karnataka, Keralam",
+                "description": "",
+                "url": "https://www.rbi.org.in/scripts/AnnualReportPublications.aspx?Id=24120",
+                "published_at": "2026-11-30T04:48:32.182730+05:30"
+            },
+            {
+                "id": "rbi_999250729",
+                "title": "States: Chhattisgarh,  Goa, Gujarat, Haryana",
+                "description": "",
+                "url": "https://www.rbi.org.in/scripts/AnnualReportPublications.aspx?Id=24119",
+                "published_at": "2026-11-30T04:48:32.182730+05:30"
+            },
+            {
+                "id": "rbi_2557845546",
+                "title": "States: Andhra Pradesh,  Arunachal Pradesh, Assam, Bihar",
+                "description": "",
+                "url": "https://www.rbi.org.in/scripts/AnnualReportPublications.aspx?Id=24118",
+                "published_at": "2026-11-30T04:48:32.182730+05:30"
+            },
+            {
+                "id": "rbi_202732657",
+                "title": "States: West Bengal, All-India",
+                "description": "",
+                "url": "https://www.rbi.org.in/scripts/AnnualReportPublications.aspx?Id=24117",
+                "published_at": "2026-11-30T04:48:32.182730+05:30"
+            }
+        ]
+    },
+    "sebi": {
+        "Updates": [
+            {
+                "id": "sebi_1650382299",
+                "title": "Release Order for Recovery Certificate No. 7696 of 2024 against S Nagarajan (PAN – ARHPN2907P) in the matter of Arvind Remedies Limited",
+                "description": "",
+                "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/nov-2026/release-order-for-recovery-certificate-no-7696-of-2024-against-s-nagarajan-pan-arhpn2907p-in-the-matter-of-arvind-remedies-limited_105994.html",
+                "published_at": "2026-11-30T04:48:32.182730+05:30"
+            },
+            {
+                "id": "sebi_106530212",
+                "title": "Completion of Recovery Certificate No. 7696 of 2024 dated November 27, 2026 issued to S Nagarajan in the matter of Arvind Remedies Ltd.",
+                "description": "",
+                "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/nov-2026/completion-of-recovery-certificate-no-7696-of-2024-dated-november-27-2026-issued-to-s-nagarajan-in-the-matter-of-arvind-remedies-ltd-_105992.html",
+                "published_at": "2026-11-30T04:48:32.182730+05:30"
+            },
+            {
+                "id": "sebi_2912730846",
+                "title": "FPI Participation in Exchange Traded Commodity Derivatives (ETCDs)",
+                "description": "",
+                "url": "https://www.sebi.gov.in/legal/circulars/nov-2026/fpi-participation-in-exchange-traded-commodity-derivatives-etcds-_105989.html",
+                "published_at": "2026-11-30T04:48:32.182730+05:30"
+            },
+            {
+                "id": "sebi_982528081",
+                "title": "Appeal No. 7169 of 2026",
+                "description": "",
+                "url": "https://www.sebi.gov.in/enforcement/orders/nov-2026/appeal-no-7169-of-2026_105981.html",
+                "published_at": "2026-11-30T04:48:32.182730+05:30"
+            },
+            {
+                "id": "sebi_885892870",
+                "title": "Appeal No. 7168 of 2026 filed by Ravi",
+                "description": "",
+                "url": "https://www.sebi.gov.in/enforcement/orders/nov-2026/appeal-no-7168-of-2026-filed-by-ravi_105979.html",
+                "published_at": "2026-11-30T04:48:32.182730+05:30"
+            },
+            {
+                "id": "sebi_1014931283",
+                "title": "Clarification on certain media reports regarding Consultation Paper on Strengthening the Governance of Market Infrastructure Institutions (MIIs)",
+                "description": "",
+                "url": "https://www.sebi.gov.in/media-and-notifications/press-releases/nov-2026/clarification-on-certain-media-reports-regarding-consultation-paper-on-strengthening-the-governance-of-market-infrastructure-institutions-miis-_105978.html",
+                "published_at": "2026-11-30T04:48:32.182730+05:30"
+            },
+            {
+                "id": "sebi_1050014520",
+                "title": "Release Order dated November 27, 2026 issued under RC No. 9320 of 2026 drawn against Satyen Bhupendra Dalal (PAN: AACPD0426F) in the matter of Veerkrupa Jewellers Limited.",
+                "description": "",
+                "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/nov-2026/release-order-dated-november-27-2026-issued-under-rc-no-9320-of-2026-drawn-against-satyen-bhupendra-dalal-pan-aacpd0426f-in-the-matter-of-veerkrupa-jewellers-limited-_105976.html",
+                "published_at": "2026-11-30T04:48:32.182730+05:30"
+            },
+            {
+                "id": "sebi_1572360020",
+                "title": "Order in respect of Raj Kumar Yadav in the matter of M/s Real Sunshine Corp Limited",
+                "description": "",
+                "url": "https://www.sebi.gov.in/enforcement/orders/nov-2026/order-in-respect-of-raj-kumar-yadav-in-the-matter-of-m-s-real-sunshine-corp-limited_105972.html",
+                "published_at": "2026-11-30T04:48:32.182730+05:30"
+            },
+            {
+                "id": "sebi_3343147880",
+                "title": "SEBI Order for Compliance – General Remittance Order dated 27.11.2026 in Recovery Certificate No. 2862 of 2020 issued against Rohini Popatlal Parikh in the matter of Kushal Tradelink Ltd.",
+                "description": "",
+                "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/nov-2026/sebi-order-for-compliance-general-remittance-order-dated-27-11-2026-in-recovery-certificate-no-2862-of-2020-issued-against-rohini-popatlal-parikh-in-the-matter-of-kushal-tradelink-ltd-_105970.html",
+                "published_at": "2026-11-30T04:48:32.182730+05:30"
+            },
+            {
+                "id": "sebi_1102204259",
+                "title": "Completion Order dated November 27, 2026 against Satyen Bhupendra Dalal (PAN: AACPD0426F) in the matter of Veerkrupa Jewellers Limited under RC No. 9320 of 2026",
+                "description": "",
+                "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/nov-2026/completion-order-dated-november-27-2026-against-satyen-bhupendra-dalal-pan-aacpd0426f-in-the-matter-of-veerkrupa-jewellers-limited-under-rc-no-9320-of-2026_105968.html",
+                "published_at": "2026-11-30T04:48:32.182730+05:30"
+            },
+            {
+                "id": "sebi_1244972321",
+                "title": "Appeal No. 7167 of 2026 filed by Ravi",
+                "description": "",
+                "url": "https://www.sebi.gov.in/enforcement/orders/nov-2026/appeal-no-7167-of-2026-filed-by-ravi_103697.html",
+                "published_at": "2026-11-30T04:48:32.182730+05:30"
+            },
+            {
+                "id": "sebi_3869530315",
+                "title": "SEBI Order for Compliance - General Remittance Order dated 26.11.2026 in Recovery Certificate No. 520 of 2014 issued against Suresh Hanswal in the matter of synchronized Trading by connected persons",
+                "description": "",
+                "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/nov-2026/sebi-order-for-compliance-general-remittance-order-dated-26-11-2026-in-recovery-certificate-no-520-of-2014-issued-against-suresh-hanswal-in-the-matter-of-synchronized-trading-by-connected-persons_105991.html",
+                "published_at": "2026-11-30T04:48:32.182730+05:30"
+            },
+            {
+                "id": "sebi_2592744673",
+                "title": "Notices of Attachment of Bank and Post Office accounts and Demat Accounts and mutual Fund Folios with AP Nos. 15901 and 15902 of 2026 dated November 26, 2026 against Satyen Bhupendra Dalal (PAN: AACPD0426F) in the matter of Veerkrupa Jewellers Limited under RC No. 9320 of 2026",
+                "description": "",
+                "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/nov-2026/notices-of-attachment-of-bank-and-post-office-accounts-and-demat-accounts-and-mutual-fund-folios-with-ap-nos-15901-and-15902-of-2026-dated-november-26-2026-against-satyen-bhupendra-dalal-pan-aacpd-_105974.html",
+                "published_at": "2026-11-30T04:48:32.182730+05:30"
+            },
+            {
+                "id": "sebi_3745848798",
+                "title": "Ex-Parte Interim Order in the matter of Le Lavoir Limited and Others",
+                "description": "",
+                "url": "https://www.sebi.gov.in/enforcement/orders/nov-2026/ex-parte-interim-order-in-the-matter-of-le-lavoir-limited-and-others_105966.html",
+                "published_at": "2026-11-30T04:48:32.182730+05:30"
+            },
+            {
+                "id": "sebi_2434365525",
+                "title": "Adjudication Order in the matter of Vanita Krishnakant Gandhi",
+                "description": "",
+                "url": "https://www.sebi.gov.in/enforcement/orders/nov-2026/adjudication-order-in-the-matter-of-vanita-krishnakant-gandhi_105859.html",
+                "published_at": "2026-11-30T04:48:32.182730+05:30"
+            },
+            {
+                "id": "sebi_786954192",
+                "title": "Adjudication Order in the matter of investigation in the Financial Statements of Lloyds Enterprises Limited",
+                "description": "",
+                "url": "https://www.sebi.gov.in/enforcement/orders/nov-2026/adjudication-order-in-the-matter-of-investigation-in-the-financial-statements-of-lloyds-enterprises-limited_105858.html",
+                "published_at": "2026-11-30T04:48:32.182730+05:30"
+            },
+            {
+                "id": "sebi_1662897729",
+                "title": "Half-yearly review of -Significant Indices- under SEBI (Index Providers) Regulations, 2024",
+                "description": "",
+                "url": "https://www.sebi.gov.in/legal/circulars/nov-2026/half-yearly-review-of-significant-indices-under-sebi-index-providers-regulations-2024_105853.html",
+                "published_at": "2026-11-30T04:48:32.182730+05:30"
+            },
+            {
+                "id": "sebi_1910374885",
+                "title": "Simplification of client on-boarding and rationalisation of risk management framework at KYC Registration Agencies",
+                "description": "",
+                "url": "https://www.sebi.gov.in/legal/circulars/nov-2026/simplification-of-client-on-boarding-and-rationalisation-of-risk-management-framework-at-kyc-registration-agencies_105839.html",
+                "published_at": "2026-11-30T04:48:32.182730+05:30"
+            },
+            {
+                "id": "sebi_2209333850",
+                "title": "Caution to investors regarding impersonation of SEBI registered intermediaries on closed user groups of social media platforms",
+                "description": "",
+                "url": "https://www.sebi.gov.in/media-and-notifications/press-releases/nov-2026/caution-to-investors-regarding-impersonation-of-sebi-registered-intermediaries-on-closed-user-groups-of-social-media-platforms_105944.html",
+                "published_at": "2026-11-30T04:48:32.182730+05:30"
+            },
+            {
+                "id": "sebi_4264458934",
+                "title": "Advisory Regarding Unregulated Pre-listing Premium often called as Grey Market Premium (GMP) for Upcoming Initial Public Offers (IPOs)",
+                "description": "",
+                "url": "https://www.sebi.gov.in/media-and-notifications/press-releases/nov-2026/advisory-regarding-unregulated-pre-listing-premium-often-called-as-grey-market-premium-gmp-for-upcoming-initial-public-offers-ipos-_105942.html",
+                "published_at": "2026-11-30T04:48:32.182730+05:30"
+            },
+            {
+                "id": "sebi_1637461595",
+                "title": "Release Order – Unickon Securities Pvt. Ltd. [Defaulter] (PAN: AAPFS5325P) in the matter of Unickon Securities Pvt. Ltd.: under Certificate No. 5163 of 2022.",
+                "description": "",
+                "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/nov-2026/release-order-unickon-securities-pvt-ltd-defaulter-pan-aapfs5325p-in-the-matter-of-unickon-securities-pvt-ltd-under-certificate-no-5163-of-2022-_105925.html",
+                "published_at": "2026-11-30T04:48:32.182730+05:30"
+            },
+            {
+                "id": "sebi_85768398",
+                "title": "Release Order – Unicon Securities Pvt. Ltd. [Defaulter] (PAN: AAPFS5325P) in the matter of Ashutosh Paper Mills Limited: under Certificate No. 3834 of 2021.",
+                "description": "",
+                "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/nov-2026/release-order-unicon-securities-pvt-ltd-defaulter-pan-aapfs5325p-in-the-matter-of-ashutosh-paper-mills-limited-under-certificate-no-3834-of-2021-_105923.html",
+                "published_at": "2026-11-30T04:48:32.182730+05:30"
+            },
+            {
+                "id": "sebi_1461778017",
+                "title": "Notice of Demand under Recovery Certificate number 9326 of 2026 dated November 20, 2026, issued to Meenu Sharma [Defaulter] (PAN: KXYPS9957R) in the matter of Unregistered Investment Advisory Services by Meenu Sharma, Proprietor of Commodity Pandit.: under Recovery Certificate No. 9326 of 2026.",
+                "description": "",
+                "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/nov-2026/notice-of-demand-under-recovery-certificate-number-9326-of-2026-dated-november-20-2026-issued-to-meenu-sharma-defaulter-pan-kxyps9957r-in-the-matter-of-unregistered-investment-advisory-services-_105921.html",
+                "published_at": "2026-11-30T04:48:32.182730+05:30"
+            },
+            {
+                "id": "sebi_1660045247",
+                "title": "Completion of Recovery Certificate No. 5163 of 2022 dated July 15, 2022 issued to Unickon Securities Pvt. Ltd. [Defaulter] (PAN: AAPFS5325P) in the matter of Unickon Securities Pvt. Ltd.",
+                "description": "",
+                "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/nov-2026/completion-of-recovery-certificate-no-5163-of-2022-dated-july-15-2022-issued-to-unickon-securities-pvt-ltd-defaulter-pan-aapfs5325p-in-the-matter-of-unickon-securities-pvt-ltd-_105919.html",
+                "published_at": "2026-11-30T04:48:32.182730+05:30"
+            },
+            {
+                "id": "sebi_2101340416",
+                "title": "Completion of Recovery Certificate No. 3834 of 2021 dated June 16, 2021 issued to Unicon Securities Pvt. Ltd. [Defaulter] (PAN: AAPFS5325P) in the matter of Ashutosh Paper Mills Limited.",
+                "description": "",
+                "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/nov-2026/completion-of-recovery-certificate-no-3834-of-2021-dated-june-16-2021-issued-to-unicon-securities-pvt-ltd-defaulter-pan-aapfs5325p-in-the-matter-of-ashutosh-paper-mills-limited-_105917.html",
+                "published_at": "2026-11-30T04:48:32.182730+05:30"
+            },
+            {
+                "id": "sebi_1337558064",
+                "title": "Notices of Attachment of Demat Accounts and Mutual Fund Folios with AP No. 15894 of 2026 dated November 19, 2026 against Paresh Mulji Kariya (PAN – AAEPK0469M)  in the matter of Anugrah Stock and Broking Private Limited under RC No. 9295 of 2026",
+                "description": "",
+                "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/nov-2026/notices-of-attachment-of-demat-accounts-and-mutual-fund-folios-with-ap-no-15894-of-2026-dated-november-19-2026-against-paresh-mulji-kariya-pan-aaepk0469m-in-the-matter-of-anugrah-stock-and-brok-_105962.html",
+                "published_at": "2026-11-30T04:48:32.182730+05:30"
+            },
+            {
+                "id": "sebi_2138769394",
+                "title": "Notices of Attachment of Bank accounts with AP No. 15893 of 2026 dated November 19, 2026 against Paresh Mulji Kariya (PAN – AAEPK0469M) in the matter of Anugrah Stock and Broking Private Limited under RC No. 9295 of 2026",
+                "description": "",
+                "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/nov-2026/notices-of-attachment-of-bank-accounts-with-ap-no-15893-of-2026-dated-november-19-2026-against-paresh-mulji-kariya-pan-aaepk0469m-in-the-matter-of-anugrah-stock-and-broking-private-limited-under-_105960.html",
+                "published_at": "2026-11-30T04:48:32.182730+05:30"
+            },
+            {
+                "id": "sebi_241477815",
+                "title": "Notices of Attachment of Demat Accounts and Mutual Fund Folios with AP No. 15890 of 2026 dated November 19, 2026 against Om Sri Sai Investments (PAN – AADFO8242K) in the matter of Anugrah Stock and Broking Private Limited under RC No. 9293 of 2026",
+                "description": "",
+                "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/nov-2026/notices-of-attachment-of-demat-accounts-and-mutual-fund-folios-with-ap-no-15890-of-2026-dated-november-19-2026-against-om-sri-sai-investments-pan-aadfo8242k-in-the-matter-of-anugrah-stock-and-br-_105958.html",
+                "published_at": "2026-11-30T04:48:32.182730+05:30"
+            },
+            {
+                "id": "sebi_101335335",
+                "title": "Notices of Attachment of Bank accounts with AP No. 15889 of 2026 dated November 19, 2026 against Om Sri Sai Investments (PAN – AADFO8242K) in the matter of Anugrah Stock and Broking Private Limited under RC No. 9293 of 2026",
+                "description": "",
+                "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/nov-2026/notices-of-attachment-of-bank-accounts-with-ap-no-15889-of-2026-dated-november-19-2026-against-om-sri-sai-investments-pan-aadfo8242k-in-the-matter-of-anugrah-stock-and-broking-private-limited-un-_105956.html",
+                "published_at": "2026-11-30T04:48:32.182730+05:30"
+            },
+            {
+                "id": "sebi_74482444",
+                "title": "Notices of Attachment of Demat Accounts and Mutual Fund Folios with AP No. 15892 of 2026 dated November 19, 2026 against Anugrah Stock and Broking Private Limited (PAN – AAACW2920N) in the matter of Anugrah Stock and Broking Private Limited under RC No. 9292 of 2026",
+                "description": "",
+                "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/nov-2026/notices-of-attachment-of-demat-accounts-and-mutual-fund-folios-with-ap-no-15892-of-2026-dated-november-19-2026-against-anugrah-stock-and-broking-private-limited-pan-aaacw2920n-in-the-matter-of-a-_105954.html",
+                "published_at": "2026-11-30T04:48:32.182730+05:30"
+            }
+        ]
+    },
+    "pib": {
+        "Finance": [
+            {
+                "id": "pib_3184399520",
+                "title": "Central Bureau of Narcotics (CBN) Madhya Pradesh Unit seizes 8.4 kg opium and 338 kg poppy straw in three major anti-drug operations; five suspects arrested",
+                "description": "",
+                "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343600",
+                "published_at": "2026-11-30T04:48:32.182730+05:30"
+            },
+            {
+                "id": "pib_467419745",
+                "title": "Central Bureau of Narcotics (CBN) Madhya Pradesh Unit seizes 1,308 kg precursors chemicals in Jodhpur, Rajasthan",
+                "description": "",
+                "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343597",
+                "published_at": "2026-11-30T04:48:32.182730+05:30"
+            },
+            {
+                "id": "pib_708595860",
+                "title": "Prime Minister Shri Narendra Modi participates in the Closing Ceremony of Birth Centenary Celebrations of Bharat Ratna Dr. Bhupen Hazarika",
+                "description": "",
+                "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343595",
+                "published_at": "2026-11-30T04:48:32.182730+05:30"
+            },
+            {
+                "id": "pib_579176986",
+                "title": "English rendering of PM’s address during closing ceremony of birth centenary celebrations of Dr. Bhupen Hazarika",
+                "description": "",
+                "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343591",
+                "published_at": "2026-11-30T04:48:32.182730+05:30"
+            },
+            {
+                "id": "pib_4039009531",
+                "title": "Student delegates explore historic sites in Kashi on Day 2 of Kashi Tamil Sangamam 5.0",
+                "description": "",
+                "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343569",
+                "published_at": "2026-11-30T04:48:32.182730+05:30"
+            },
+            {
+                "id": "pib_2151132505",
+                "title": "Over 100 students participate in Thirukkural based competitions at Namo Ghat",
+                "description": "",
+                "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343552",
+                "published_at": "2026-11-30T04:48:32.182730+05:30"
+            },
+            {
+                "id": "pib_1700881769",
+                "title": "National Zoological Park organises 23rd Sunday Bird Walk to promote Citizen Science and Conservation Awareness; Records 44 Bird Species and Over 350 Birds",
+                "description": "",
+                "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343549",
+                "published_at": "2026-11-30T04:48:32.182730+05:30"
+            },
+            {
+                "id": "pib_793500049",
+                "title": "On the Directions of Minister of Railways, Chairman & CEO, Railway Board Reviews Fog Season Preparedness of Zonal Railways and Divisions",
+                "description": "",
+                "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343530",
+                "published_at": "2026-11-30T04:48:32.182730+05:30"
+            },
+            {
+                "id": "pib_1160111330",
+                "title": "CHARTERED ACCOUNTANTS ARE INDISPENSABLE PARTNERS IN FOSTERING FINANCIAL TRANSPARENCY, ACCOUNTABILITY AND PUBLIC TRUST: LOK SABHA SPEAKER",
+                "description": "",
+                "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343516",
+                "published_at": "2026-11-30T04:48:32.182730+05:30"
+            },
+            {
+                "id": "pib_2323277130",
+                "title": "India Showcases Manufacturing Strength and Diverse Product Portfolio at 21st Lomé International Fair in Togo",
+                "description": "",
+                "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343460",
+                "published_at": "2026-11-30T04:48:32.182730+05:30"
+            },
+            {
+                "id": "pib_1757124285",
+                "title": "Prime Minister reiterates commitment to women’s empowerment, says Nari Shakti Vandan amendment is the need of the hour",
+                "description": "",
+                "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343450",
+                "published_at": "2026-11-30T04:48:32.182730+05:30"
+            },
+            {
+                "id": "pib_4177836310",
+                "title": "Power Ministers’ Conference concludes with State and UT deliberations on key Power Sector Reforms",
+                "description": "",
+                "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343436",
+                "published_at": "2026-11-30T04:48:32.182730+05:30"
+            },
+            {
+                "id": "pib_1487814788",
+                "title": "Indian Railways Approves Final Location Survey for Kakdwip-Gangasagar New Railway Line in West Bengal",
+                "description": "",
+                "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343433",
+                "published_at": "2026-11-30T04:48:32.182730+05:30"
+            },
+            {
+                "id": "pib_2058532040",
+                "title": "Raksha Mantri addresses 15th Convocation of Defence Institute of Advanced Technology (DIAT), Pune",
+                "description": "",
+                "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343412",
+                "published_at": "2026-11-30T04:48:32.182730+05:30"
+            },
+            {
+                "id": "pib_2833963217",
+                "title": "EPFO Pavilion Wins Bronze Medal at India International Trade Fair 2026",
+                "description": "",
+                "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343408",
+                "published_at": "2026-11-30T04:48:32.182730+05:30"
+            },
+            {
+                "id": "pib_3230404942",
+                "title": "Union Sports Minister Dr Mansukh Mandaviya Launches India's First Olympic Film at Landmark 100th Fit India Sundays on Cycle",
+                "description": "",
+                "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343402",
+                "published_at": "2026-11-30T04:48:32.182730+05:30"
+            },
+            {
+                "id": "pib_1043177093",
+                "title": "English rendering of PM’s address in the 140th Episode of Mann Ki Baat on 29.11.2026",
+                "description": "",
+                "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343387",
+                "published_at": "2026-11-30T04:48:32.182730+05:30"
+            },
+            {
+                "id": "pib_3411234125",
+                "title": "Raksha Mantri reviews Passing Out Parade of 151st Course, Autumn Term 2026 at NDA, Khadakwasla",
+                "description": "",
+                "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343383",
+                "published_at": "2026-11-30T04:48:32.182730+05:30"
+            },
+            {
+                "id": "pib_3018123562",
+                "title": "Rural Tourism in India",
+                "description": "",
+                "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343378",
+                "published_at": "2026-11-30T04:48:32.182730+05:30"
+            },
+            {
+                "id": "pib_2174387088",
+                "title": "Prime Minister condoles loss of lives in a mishap in Ramgarh district, Jharkhand",
+                "description": "",
+                "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343358",
+                "published_at": "2026-11-30T04:48:32.182730+05:30"
+            }
+        ]
+    }
+}
