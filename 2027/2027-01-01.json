@@ -9,6 +9,216 @@
     "sebi": {
         "Updates": [
             {
+                "id": "sebi_605703888",
+                "title": "Conviction by the Special Court in the prosecution cases",
+                "description": "",
+                "url": "https://www.sebi.gov.in/media-and-notifications/press-releases/jan-2027/conviction-by-the-special-court-in-the-prosecution-cases_106615.html",
+                "published_at": "2027-01-01T20:49:57.509040+05:30"
+            },
+            {
+                "id": "sebi_243255842",
+                "title": "Removal of Additional Disclosure Framework",
+                "description": "",
+                "url": "https://www.sebi.gov.in/legal/circulars/jan-2027/removal-of-additional-disclosure-framework_106609.html",
+                "published_at": "2027-01-01T20:49:57.509040+05:30"
+            },
+            {
+                "id": "sebi_2123265095",
+                "title": "Settlement Order in the matter of delay in intimation change by FPI QSF",
+                "description": "",
+                "url": "https://www.sebi.gov.in/enforcement/orders/jan-2027/settlement-order-in-the-matter-of-delay-in-intimation-change-by-fpi-qsf_106605.html",
+                "published_at": "2027-01-01T20:49:57.509040+05:30"
+            },
+            {
+                "id": "sebi_2786795868",
+                "title": "Adjudication Order in the matter of Thematic Inspection of Finvasia Securities Private Limited",
+                "description": "",
+                "url": "https://www.sebi.gov.in/enforcement/orders/jan-2027/adjudication-order-in-the-matter-of-thematic-inspection-of-finvasia-securities-private-limited_106603.html",
+                "published_at": "2027-01-01T20:49:57.509040+05:30"
+            },
+            {
+                "id": "sebi_3355464638",
+                "title": "Appeal No. 7215 of 2026 filed by Dhiraj Pal",
+                "description": "",
+                "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7215-of-2026-filed-by-dhiraj-pal_106600.html",
+                "published_at": "2027-01-01T20:49:57.509040+05:30"
+            },
+            {
+                "id": "sebi_2483341135",
+                "title": "Final order in the matter of inspection of Mr. Sumit Kumar Waghmare",
+                "description": "",
+                "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/final-order-in-the-matter-of-inspection-of-mr-sumit-kumar-waghmare_106596.html",
+                "published_at": "2027-01-01T20:49:57.509040+05:30"
+            },
+            {
+                "id": "sebi_1100537026",
+                "title": "Adjudication Order in the matter of investigation into front running by Mr. Navnit Gadoya, Ms. Surbhi Aggarwal and Mr. Sudhanshu Aggarwal in respect of JHP Securities Private Limited",
+                "description": "",
+                "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/adjudication-order-in-the-matter-of-investigation-into-front-running-by-mr-navnit-gadoya-ms-surbhi-aggarwal-and-mr-sudhanshu-aggarwal-in-respect-of-jhp-securities-private-limited_106590.html",
+                "published_at": "2027-01-01T20:49:57.509040+05:30"
+            },
+            {
+                "id": "sebi_2046992374",
+                "title": "Settlement Order in the matter of investigation into front running by Mr. Navnit Gadoya, Ms. Surbhi Aggarwal and Mr. Sudhanshu Aggarwal in respect of Mr. Hemang Shah",
+                "description": "",
+                "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/settlement-order-in-the-matter-of-investigation-into-front-running-by-mr-navnit-gadoya-ms-surbhi-aggarwal-and-mr-sudhanshu-aggarwal-in-respect-of-mr-hemang-shah_106588.html",
+                "published_at": "2027-01-01T20:49:57.509040+05:30"
+            },
+            {
+                "id": "sebi_984482608",
+                "title": "General Remittance dated 31.12.2026 against Ms. Arihant Securities (Proprietor Pravin Kumar Jain) (PAN: ADFPJ0754L) [\"Defaulter\"] in the matter of Betala Global Securities Limited under Recovery Certificate No. 9309 of 2026",
+                "description": "",
+                "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-dated-31-12-2026-against-ms-arihant-securities-proprietor-pravin-kumar-jain-pan-adfpj0754l-defaulter-in-the-matter-of-betala-global-securities-limited-under-recovery-certi-_106587.html",
+                "published_at": "2027-01-01T20:49:57.509040+05:30"
+            },
+            {
+                "id": "sebi_4178255228",
+                "title": "Appeal No. 7214 of 2026 filed by Sushant Kadam",
+                "description": "",
+                "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7214-of-2026-filed-by-sushant-kadam_106586.html",
+                "published_at": "2027-01-01T20:49:57.509040+05:30"
+            },
+            {
+                "id": "sebi_696204861",
+                "title": "Appeal No. 7213 of 2026 filed by Tushar Mittal",
+                "description": "",
+                "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7213-of-2026-filed-by-tushar-mittal_106584.html",
+                "published_at": "2027-01-01T20:49:57.509040+05:30"
+            },
+            {
+                "id": "sebi_2777073962",
+                "title": "Appeal No. 7212 of 2026 filed by Ajay Singh",
+                "description": "",
+                "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7212-of-2026-filed-by-ajay-singh_106583.html",
+                "published_at": "2027-01-01T20:49:57.509040+05:30"
+            },
+            {
+                "id": "sebi_1081348912",
+                "title": "Appeal No. 7209 of 2026 filed by Savita Pathak",
+                "description": "",
+                "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7209-of-2026-filed-by-savita-pathak_106581.html",
+                "published_at": "2027-01-01T20:49:57.509040+05:30"
+            },
+            {
+                "id": "sebi_4119484632",
+                "title": "Appeal No. 7206 of 2026 filed by Anang Manubhai Shah",
+                "description": "",
+                "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7206-of-2026-filed-by-anang-manubhai-shah_106580.html",
+                "published_at": "2027-01-01T20:49:57.509040+05:30"
+            },
+            {
+                "id": "sebi_283354457",
+                "title": "Appeal No. 7218 of 2026 filed by Heera Lal Khatri",
+                "description": "",
+                "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7218-of-2026-filed-by-heera-lal-khatri_106578.html",
+                "published_at": "2027-01-01T20:49:57.509040+05:30"
+            },
+            {
+                "id": "sebi_1934430069",
+                "title": "Appeal No. 7217 of 2026 filed by A Palaniappan",
+                "description": "",
+                "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7217-of-2026-filed-by-a-palaniappan_106576.html",
+                "published_at": "2027-01-01T20:49:57.509040+05:30"
+            },
+            {
+                "id": "sebi_3991706347",
+                "title": "Appeal No. 7216 of 2026 filed by Pawan Kumar Choudhary",
+                "description": "",
+                "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7216-of-2026-filed-by-pawan-kumar-choudhary_106574.html",
+                "published_at": "2027-01-01T20:49:57.509040+05:30"
+            },
+            {
+                "id": "sebi_1057538373",
+                "title": "Appeal No. 7211 of 2026 filed by Shambhunath Yadav",
+                "description": "",
+                "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7211-of-2026-filed-by-shambhunath-yadav_106572.html",
+                "published_at": "2027-01-01T20:49:57.509040+05:30"
+            },
+            {
+                "id": "sebi_1482543895",
+                "title": "Appeal No. 7210 of 2026 filed by Shubham Kumar Singh",
+                "description": "",
+                "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7210-of-2026-filed-by-shubham-kumar-singh_106571.html",
+                "published_at": "2027-01-01T20:49:57.509040+05:30"
+            },
+            {
+                "id": "sebi_861797950",
+                "title": "Appeal No. 7208 of 2026 filed by Jameel Akhatar",
+                "description": "",
+                "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7208-of-2026-filed-by-jameel-akhatar_106569.html",
+                "published_at": "2027-01-01T20:49:57.509040+05:30"
+            },
+            {
+                "id": "sebi_577590024",
+                "title": "Appeal No. 7207 of 2026 filed by Yogesh Maan",
+                "description": "",
+                "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7207-of-2026-filed-by-yogesh-maan_106568.html",
+                "published_at": "2027-01-01T20:49:57.509040+05:30"
+            },
+            {
+                "id": "sebi_654604391",
+                "title": "Securities and Exchange Board of India (Issue of Capital and Disclosure Requirements) (Second Amendment) Regulations, 2026",
+                "description": "",
+                "url": "https://www.sebi.gov.in/legal/regulations/dec-2026/securities-and-exchange-board-of-india-issue-of-capital-and-disclosure-requirements-second-amendment-regulations-2026_106564.html",
+                "published_at": "2027-01-01T20:49:57.509040+05:30"
+            },
+            {
+                "id": "sebi_2221951333",
+                "title": "Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) (Fourth Amendment) Regulations, 2026",
+                "description": "",
+                "url": "https://www.sebi.gov.in/legal/regulations/dec-2026/securities-and-exchange-board-of-india-listing-obligations-and-disclosure-requirements-fourth-amendment-regulations-2026_106562.html",
+                "published_at": "2027-01-01T20:49:57.509040+05:30"
+            },
+            {
+                "id": "sebi_4098141845",
+                "title": "Securities and Exchange Board of India (Alternative Investment Funds) (Fourth Amendment) Regulations, 2026",
+                "description": "",
+                "url": "https://www.sebi.gov.in/legal/regulations/dec-2026/securities-and-exchange-board-of-india-alternative-investment-funds-fourth-amendment-regulations-2026_106555.html",
+                "published_at": "2027-01-01T20:49:57.509040+05:30"
+            },
+            {
+                "id": "sebi_2138638768",
+                "title": "Securities Contracts (Regulation) (Stock Exchanges and Clearing Corporations) (Amendment) Regulations, 2026",
+                "description": "",
+                "url": "https://www.sebi.gov.in/legal/regulations/dec-2026/securities-contracts-regulation-stock-exchanges-and-clearing-corporations-amendment-regulations-2026_106553.html",
+                "published_at": "2027-01-01T20:49:57.509040+05:30"
+            },
+            {
+                "id": "sebi_3390278633",
+                "title": "Securities and Exchange Board of India (Custodian) (Second Amendment) Regulations, 2026",
+                "description": "",
+                "url": "https://www.sebi.gov.in/legal/regulations/dec-2026/securities-and-exchange-board-of-india-custodian-second-amendment-regulations-2026_106551.html",
+                "published_at": "2027-01-01T20:49:57.509040+05:30"
+            },
+            {
+                "id": "sebi_1415825843",
+                "title": "Securities and Exchange Board of India (Depositories and Participants) (Amendment) Regulations, 2026​",
+                "description": "",
+                "url": "https://www.sebi.gov.in/legal/regulations/dec-2026/securities-and-exchange-board-of-india-depositories-and-participants-amendment-regulations-2026-_106550.html",
+                "published_at": "2027-01-01T20:49:57.509040+05:30"
+            },
+            {
+                "id": "sebi_3747114432",
+                "title": "SEBI order for compliance - Release Order dated December 30, 2026 issued under RC No. 7754 of 2024 drawn against Mr. Sandeep Tiwari in the matter of Unregistered Investment Advisory Services.",
+                "description": "",
+                "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/sebi-order-for-compliance-release-order-dated-december-30-2026-issued-under-rc-no-7754-of-2024-drawn-against-mr-sandeep-tiwari-in-the-matter-of-unregistered-investment-advisory-services-_106607.html",
+                "published_at": "2027-01-01T20:49:57.509040+05:30"
+            },
+            {
+                "id": "sebi_4129836756",
+                "title": "SEBI Order for Compliance – Completion Order for Recovery Certificate No.7754 of 2024 against Mr. Sandeep Tiwari in the matter of Unregistered Investment Advisory Services.",
+                "description": "",
+                "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/sebi-order-for-compliance-completion-order-for-recovery-certificate-no-7754-of-2024-against-mr-sandeep-tiwari-in-the-matter-of-unregistered-investment-advisory-services-_106601.html",
+                "published_at": "2027-01-01T20:49:57.509040+05:30"
+            },
+            {
+                "id": "sebi_1519547665",
+                "title": "SEBI Order for Compliance -  Completion Order for Recovery Certificate No. 7981 of 2024 against SHIVKHORI MERCANTILE PRIVATE LIMITED in the matter of Dealing in Illiquid Stock Options at BSE.",
+                "description": "",
+                "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/sebi-order-for-compliance-completion-order-for-recovery-certificate-no-7981-of-2024-against-shivkhori-mercantile-private-limited-in-the-matter-of-dealing-in-illiquid-stock-options-at-bse-_106549.html",
+                "published_at": "2027-01-01T20:49:57.509040+05:30"
+            },
+            {
                 "id": "sebi_4013019778",
                 "title": "Final order in the matter of inspection of Mr. Sumit Kumar Waghmare",
                 "description": "",
@@ -222,6 +432,146 @@
     },
     "pib": {
         "Finance": [
+            {
+                "id": "pib_670096657",
+                "title": "Year End Review: Department of Drinking Water and Sanitation, Ministry of Jal Shakti",
+                "description": "",
+                "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358332",
+                "published_at": "2027-01-01T20:49:57.509040+05:30"
+            },
+            {
+                "id": "pib_2053012314",
+                "title": "Union Sports Minister Dr. Mansukh Mandaviya and Meghalaya Chief Minister Conrad K. Sangma Review Preparations for Upcoming National Games",
+                "description": "",
+                "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358330",
+                "published_at": "2027-01-01T20:49:57.509040+05:30"
+            },
+            {
+                "id": "pib_1096422432",
+                "title": "IEPFA Successfully Clears Dividend Payment Backlog, Disburses ₹188 Crore in Two Months",
+                "description": "",
+                "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358314",
+                "published_at": "2027-01-01T20:49:57.509040+05:30"
+            },
+            {
+                "id": "pib_1030137205",
+                "title": "428 Scheduled Caste Youth Enrolled in Skill Development Training Programmes in Kerala through NSFDC during the Last Five Financial Years",
+                "description": "",
+                "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358303",
+                "published_at": "2027-01-01T20:49:57.509040+05:30"
+            },
+            {
+                "id": "pib_3236451364",
+                "title": "Prime Minister thanks Bangladesh PM Tarique Rahman for New Year greetings, reiterates commitment to strengthening bilateral ties",
+                "description": "",
+                "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358301",
+                "published_at": "2027-01-01T20:49:57.509040+05:30"
+            },
+            {
+                "id": "pib_1048727981",
+                "title": "Proposed revision of third-party motor insurance to reward responsible driving and strengthen road safety",
+                "description": "",
+                "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358288",
+                "published_at": "2027-01-01T20:49:57.509040+05:30"
+            },
+            {
+                "id": "pib_3053052235",
+                "title": "Union Minister Dr. Virendra Kumar Emphasises Safety, Dignity and Empowerment of SafaiMitras at ‘SafaiMitra Suraksha Evam Samman Programme’ at Ludhiana in Punjab",
+                "description": "",
+                "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358285",
+                "published_at": "2027-01-01T20:49:57.509040+05:30"
+            },
+            {
+                "id": "pib_2356325536",
+                "title": "Five Cheetah Cubs Born at Kuno National Park on New Year’s Day; India’s Cheetah Population Rises to 68",
+                "description": "",
+                "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358273",
+                "published_at": "2027-01-01T20:49:57.509040+05:30"
+            },
+            {
+                "id": "pib_1300707511",
+                "title": "Chairperson Justice Satish Chandra Sharma (Retd.) writes to Speakers of Lok Sabha, State/UT Legislative Assemblies for nomination of Associate Members",
+                "description": "",
+                "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358272",
+                "published_at": "2027-01-01T20:49:57.509040+05:30"
+            },
+            {
+                "id": "pib_2140284719",
+                "title": "Coal Dispatch Registers Robust Growth of 16.46% in December 2026, Reaching 104.95 MT",
+                "description": "",
+                "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358223",
+                "published_at": "2027-01-01T20:49:57.509040+05:30"
+            },
+            {
+                "id": "pib_3128375035",
+                "title": "Vice-President to visit Madhya Pradesh on January 2, 2027",
+                "description": "",
+                "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358220",
+                "published_at": "2027-01-01T20:49:57.509040+05:30"
+            },
+            {
+                "id": "pib_1484105353",
+                "title": "Prime Minister conveys heartfelt wishes to actor Anupam Kher’s mother and expresses gratitude for her blessings",
+                "description": "",
+                "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358205",
+                "published_at": "2027-01-01T20:49:57.509040+05:30"
+            },
+            {
+                "id": "pib_146417339",
+                "title": "Prime Minister shares Sanskrit Subhashitam conveying wishes for happiness and well-being in 2027",
+                "description": "",
+                "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358200",
+                "published_at": "2027-01-01T20:49:57.509040+05:30"
+            },
+            {
+                "id": "pib_3501998951",
+                "title": "Union Minister Ashwini Vaishnaw Emphasises the Need to Restore Trust in the Digital Ecosystem",
+                "description": "",
+                "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358188",
+                "published_at": "2027-01-01T20:49:57.509040+05:30"
+            },
+            {
+                "id": "pib_3316508733",
+                "title": "Union Minister Ashwini Vaishnaw Stresses Need for Expert Guidance in Shaping Children's Digital Experiences",
+                "description": "",
+                "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358187",
+                "published_at": "2027-01-01T20:49:57.509040+05:30"
+            },
+            {
+                "id": "pib_386975972",
+                "title": "Giving Citizens a Voice in Digital Space: Shri Ashwini Vaishnaw Calls for a Stronger Legal Framework",
+                "description": "",
+                "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358186",
+                "published_at": "2027-01-01T20:49:57.509040+05:30"
+            },
+            {
+                "id": "pib_391392992",
+                "title": "Members of a Delegation of Non-Gazetted Staff Union of the India Meteorological Department Call Upon Union Minister Dr. Jitendra Singh; Express Appreciation of the Rapid Expansion and Upgradation of the Services Provided by IMD under the Leadership of PM Shri Narendra Modi",
+                "description": "",
+                "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358174",
+                "published_at": "2027-01-01T20:49:57.509040+05:30"
+            },
+            {
+                "id": "pib_377890376",
+                "title": "Union Minister of State Smt. Raksha Khadse Chairs Review Meeting at RGNIYD; Calls for Strengthening Youth Leadership, Research and Grassroots Capacity Building",
+                "description": "",
+                "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358167",
+                "published_at": "2027-01-01T20:49:57.509040+05:30"
+            },
+            {
+                "id": "pib_2589781130",
+                "title": "Government of India extends Customs Duty Exemption on Cotton imports up to 30th June 2027",
+                "description": "",
+                "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358166",
+                "published_at": "2027-01-01T20:49:57.509040+05:30"
+            },
+            {
+                "id": "pib_3300759344",
+                "title": "NHAI Rejects Abnormally Low Bid for Bar–Bilara–Jodhpur Highway Maintenance Contract to Ensure Quality and Financial Viability",
+                "description": "",
+                "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358158",
+                "published_at": "2027-01-01T20:49:57.509040+05:30"
+            },
             {
                 "id": "pib_135146653",
                 "title": "YEAR END REVIEW 2026: MINISTRY OF DEFENCE",
